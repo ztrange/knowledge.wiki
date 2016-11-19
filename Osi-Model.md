@@ -23,3 +23,4 @@ The recommendation X.200 describes seven layers, labeled 1 to 7. Layer 1 is the 
 2 Data link (MAC)
 
 1 Physical (Ethernet, WiFi+WPA)
+
