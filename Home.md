@@ -1,13 +1,8 @@
-## Network 
+## Network & Security
+* [[OSI Model|Osi model]]
+* [[OAuth|OAuth]]
 
-[[OSI Model|Osi model]]
-
-## Security
-
-[[OAuth|OAuth]]
 
 ## Other
-
-[[Markdown]]
-
-[[Linux]]
+* [[Markdown]]
+* [[Linux]]
