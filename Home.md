@@ -1,1 +1,4 @@
-Welcome to the knowledge wiki!
+## Networking 
+
+[[OSI Model|osi]]
+
