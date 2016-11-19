@@ -1,4 +1,4 @@
 ## Networking 
 
-[[OSI Model|osi]]
+[[OSI Model|Osi model]]
 
