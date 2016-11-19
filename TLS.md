@@ -12,3 +12,5 @@ The TLS protocol is designed to provide three essential services to all applicat
 * **Encryption** A mechanism to obfuscate what is sent from one host to another.
 * **Authentication** A mechanism to verify the validity of provided identification material.
 * **Integrity** A mechanism to detect message tampering and forgery.
+
+In order to establish a cryptographically secure data channel, the connection peers must agree on which ciphersuites will be used and the keys used to encrypt the data. The TLS protocol specifies a well-defined **handshake** sequence to perform this exchange, which we will examine in detail in TLS Handshake. The ingenious part of this handshake, and the reason TLS works in practice, is due to its use of **public key cryptography (also known as asymmetric key cryptography)**, which allows the peers to negotiate a shared secret key without having to establish any prior knowledge of each other, and to do so over an unencrypted channel.
