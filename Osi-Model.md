@@ -24,3 +24,4 @@ The recommendation X.200 describes seven layers, labeled 1 to 7. Layer 1 is the 
 
 1 Physical (Ethernet, WiFi+WPA)
 
+![OSI model wiht protocol examples](https://raw.githubusercontent.com/ztrange/knowledge/master/assets/osi.jpg)
