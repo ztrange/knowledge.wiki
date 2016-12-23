@@ -6,6 +6,7 @@
 ## Other
 * [[Markdown]]
 * [[Git]]
+* [[WSL]]
 
 ## Guitar
 * [[Fingerstyle exercises]]
