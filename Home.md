@@ -5,7 +5,7 @@
 
 ## Other
 * [[Markdown]]
-* [[Linux]]
+* [[Git]]
 
 ## Guitar
 * [[Fingerstyle exercises]]
