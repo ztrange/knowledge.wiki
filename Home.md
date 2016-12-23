@@ -6,3 +6,6 @@
 ## Other
 * [[Markdown]]
 * [[Linux]]
+
+## Guitar
+* [[Fingerstyle exercises]]
