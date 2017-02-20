@@ -1,4 +1,7 @@
 ## Mongodump
+http://www.thegeekstuff.com/2013/09/mongodump-mongorestore
+http://stackoverflow.com/questions/27933169/create-mongo-backup-restore-without-indexes
+
 `mongodump --db mongodevdb --username mongodevdb --password YourSecretPwd`
 
 ## Mongorestore
