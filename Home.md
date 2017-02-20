@@ -7,7 +7,7 @@
 * [[Markdown]]
 * [[Git]]
 * [[WSL]]
-* [[Mongo]]
+* [[MongoDB]]
 
 ## Guitar
 * [[Fingerstyle exercises]]
