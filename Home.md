@@ -3,7 +3,7 @@
 * [[OAuth|OAuth]]
 
 
-## Other
+## Other IT
 * [[Markdown]]
 * [[Git]]
 * [[WSL]]
