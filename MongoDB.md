@@ -12,3 +12,8 @@ http://stackoverflow.com/questions/27933169/create-mongo-backup-restore-without-
 ### Options
 - --drop Drop existing collections before restoring
 - --noIndexRestore Restore without indexes
+
+# Operations
+Remove an array element by index
+`db.lists.update({}, {$unset : {"interests.3" : 1 }})`
+`db.lists.update({}, {$pull : {"interests" : null}})`
