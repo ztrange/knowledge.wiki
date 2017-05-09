@@ -15,5 +15,7 @@ http://stackoverflow.com/questions/27933169/create-mongo-backup-restore-without-
 
 # Operations
 Remove an array element by index
-`db.lists.update({}, {$unset : {"interests.3" : 1 }})`
-`db.lists.update({}, {$pull : {"interests" : null}})`
+```
+db.lists.update({}, {$unset : {"interests.3" : 1 }})
+db.lists.update({}, {$pull : {"interests" : null}})
+```
